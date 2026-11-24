@@ -45,7 +45,7 @@ const PROJECTS: Array<{
 		image: '/companies/talentlabs.png',
 		titleKey: 'proj_talentlabs_title',
 		descKey: 'proj_talentlabs_description',
-		tech: 'Laravel, Filament, Reverb, Queues, OpenAI',
+		tech: 'Laravel, Filament, Reverb, Queues, OpenAI, Python, Rust',
 		url: 'https://talentlabs.tech',
 	},
 	{

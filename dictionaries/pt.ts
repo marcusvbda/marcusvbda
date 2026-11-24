@@ -20,7 +20,7 @@ const ptBR: Record<string, string> = {
 	hero_role: 'Engenheiro Full Stack construindo agentes de IA',
 	location: 'Dublin, Irlanda',
 
-	bio: 'Engenheiro full stack com mais de 13 anos construindo produtos de pagamentos, fintech e investimentos de ponta a ponta e, hoje, agentes de IA que rodam em produção. Desenvolvedor líder da Carteira no Investidor10 (24.000+ usuários por dia) e fundador da Gravity Labs.',
+	bio: 'Engenheiro full stack com mais de 13 anos transformando problemas complexos em produtos que as pessoas realmente usam. Da arquitetura ao deploy, construo sistemas de pagamentos, fintech e investimentos e, hoje, agentes de IA que rodam em produção.',
 
 	checkCv: 'Ver meu currículo',
 	cta: 'Entre em contato',
@@ -34,26 +34,11 @@ const ptBR: Record<string, string> = {
 		'Engenheiro full stack construindo produtos de pagamentos, fintech e investimentos de ponta a ponta, e agentes de IA que rodam em produção.',
 
 	aboutDescription:
-		'Tenho mais de 13 anos construindo produtos de pagamentos, fintech e investimentos de ponta a ponta e, hoje, agentes de IA que rodam em produção. Na Gravity Labs, consultoria de tecnologia e IA que fundei, construo software sob medida e agentes de IA para empresas, da estratégia ao software funcionando. Para o Divercity Park projetei e mantenho um agente de IA no WhatsApp que atende clientes e cota festas com preços atualizados da API do parque, repassa a conversa para a equipe com um resumo quando não sabe responder e transforma perguntas sem resposta em um FAQ que a equipe completa.\n\nNo Investidor10 sou desenvolvedor líder e responsável pela Carteira, produto de carteira que atende mais de 24.000 usuários por dia. Sou o engenheiro mais sênior do produto e a referência técnica para decisões de arquitetura e code review. Construí as atualizações em tempo real (WebSockets, Redis) e as integrações de IA/MCP, participei da migração de um monólito Laravel para React 19, Next.js e um app React Native offline-first, e projetei o produto de Imposto de Renda para o período anual de declaração no Brasil.\n\nAntes disso, trabalhei na plataforma principal de pagamentos da Payt, escalando-a do MVP a aproximadamente R$6,5 milhões (~US$1,3 milhão) em volume mensal no pico, com fluxos antifraude que reduziram em mais de 60% as fraudes e os chargebacks. Também construí uma camada de gateways de pagamento com mais de 50 provedores na Vega Checkout e entreguei mais de 10 projetos corporativos na Diwe para clientes como Unimed, Gerdau, Saint-Gobain, Adidas e Intelbras.\n\nTrabalho com desenvolvimento orientado a especificações e agentes de código com IA (Claude Code) para planejamento, implementação e revisão. Minha stack é TypeScript, PHP, Python, React, Next.js, React Native, Node.js, NestJS, Laravel, PostgreSQL, MySQL, Redis, AWS, Docker, n8n, as APIs da OpenAI e da Anthropic e MCP.\n\nAtuo como pessoa jurídica (B2B), por isso alguns vínculos ocorreram em paralelo. Moro em Dublin, Irlanda, e estou disponível para contratos remotos, meio período ou período integral, com sobreposição de fuso horário europeu e brasileiro.',
+		'Tenho mais de 13 anos construindo produtos de pagamentos, fintech e investimentos de ponta a ponta e, hoje, agentes de IA que rodam em produção.\n\nSou desenvolvedor líder da Carteira no Investidor10, que atende mais de 24.000 usuários por dia. Antes, ajudei a escalar a plataforma de pagamentos da Payt do MVP a cerca de R$6,5 milhões em volume mensal, com fluxos antifraude que cortaram fraudes e chargebacks em mais de 60%.\n\nTrabalho principalmente com TypeScript, PHP, Python, React, Next.js, Node.js e Laravel, e uso agentes de código com IA no dia a dia. Moro em Dublin, Irlanda, e estou disponível para contratos remotos, com sobreposição de fuso europeu e brasileiro.',
 
 	// experience
 	'Career Journey': 'Trajetória Profissional',
 	Present: 'Atual',
-
-	exp_gravitylabs_role: 'Fundador e CTO',
-	exp_gravitylabs_company: 'Gravity Labs',
-	exp_gravitylabs_period: 'Março de 2024 – Atual',
-	exp_gravitylabs_description:
-		'• Consultoria de tecnologia e IA que ajuda empresas a melhorar produtos e processos, da estratégia ao software funcionando.\n• Desenvolvimento de software sob medida: plataformas web, ferramentas internas e integrações, com a stack escolhida conforme cada projeto.\n• Automação e agentes de IA: fluxos que reduzem trabalho manual e agentes de atendimento no WhatsApp e em outros canais via API da Meta, construídos com n8n, Claude e a API da OpenAI.\n• Redes sociais e presença digital: conteúdo, perfis e identidade de marca para que os negócios sejam encontrados e lembrados.\n• Consultoria em IA e tecnologia: onde a IA realmente economiza tempo e dinheiro, quais ferramentas adotar e como incorporá-las à rotina da operação.\n• Lancei dois produtos próprios pela Gravity Labs: Trakk (https://trakk.mvbassalobre.com), app de metas pessoais com servidor MCP para assistentes de IA, e Talent Labs (https://talentlabs.tech), plataforma de busca de vagas que envia candidaturas personalizadas pelo Gmail do próprio candidato.\n• Divercity Park: projetei e mantenho em produção um agente de IA no WhatsApp. Ele responde sobre preços, horários e festas com dados em tempo real da API do parque, segue regras rígidas de preço, repassa conversas para a equipe com um resumo e registra perguntas sem resposta em um ciclo de feedback de FAQ.\n• Construí o site do parque (Next.js, Supabase, Vercel), incluindo assinatura digital de contratos de festa e ingressos antecipados com validação por QR code.',
-	exp_gravitylabs_techStack:
-		'n8n, WAHA, OpenAI API, PostgreSQL, Next.js, Supabase, Vercel',
-
-	exp_talentlabs_role: 'Fundador',
-	exp_talentlabs_company: 'Talent Labs',
-	exp_talentlabs_period: '2026 – Atual',
-	exp_talentlabs_description:
-		'• Fundador da Talent Labs (https://talentlabs.tech), plataforma de busca de vagas para candidatos, lançada pela Gravity Labs.\n• Coleta vagas de várias fontes e usa um LLM para extrair dados estruturados de cada uma: stack, senioridade, localização e remoto.\n• Encontra o contato de recrutamento da empresa e envia candidaturas personalizadas pelo Gmail do próprio candidato, com templates e currículos em inglês e português.\n• Construída com Laravel, Filament, Reverb, filas e a API da OpenAI.',
-	exp_talentlabs_techStack: 'Laravel, Filament, Reverb, Queues, OpenAI API',
 
 	exp_investidor10_role: 'Engenheiro Full Stack Sênior',
 	exp_investidor10_company: 'Investidor10',
@@ -129,7 +114,7 @@ const ptBR: Record<string, string> = {
 	proj_gravitylabs_title: 'Gravity Labs',
 
 	proj_gravitylabs_description:
-		'Consultoria de tecnologia e IA que constrói software sob medida, automação e agentes de IA para empresas, da estratégia ao software funcionando.',
+		'Projeto pessoal. Consultoria de tecnologia e IA que constrói software sob medida, automação e agentes de IA para empresas, da estratégia ao software funcionando.',
 
 	proj_divercity_title: 'Divercity Park',
 
@@ -139,7 +124,7 @@ const ptBR: Record<string, string> = {
 	proj_talentlabs_title: 'Talent Labs',
 
 	proj_talentlabs_description:
-		'Lançado pela Gravity Labs. Plataforma de busca de vagas para candidatos: coleta vagas de várias fontes, usa um LLM para extrair dados estruturados de cada vaga (stack, senioridade, localização, remoto), encontra o contato de recrutamento da empresa e envia candidaturas personalizadas pelo Gmail do próprio candidato, com templates e currículos em inglês e português.',
+		'Projeto pessoal, lançado pela Gravity Labs. Plataforma de busca de vagas para candidatos: coleta vagas de várias fontes, usa um LLM para extrair dados estruturados de cada vaga (stack, senioridade, localização, remoto), encontra o contato de recrutamento da empresa e envia candidaturas personalizadas pelo Gmail do próprio candidato, com templates e currículos em inglês e português. Microsserviços em Python e Rust cuidam da adaptação dos currículos e da coleta das vagas.',
 
 	proj_trakk_title: 'Trakk',
 
@@ -227,7 +212,7 @@ const ptBR: Record<string, string> = {
 		'APIs REST · Microsserviços · Sistemas Orientados a Eventos · Filas Assíncronas · Pagamentos · WebSockets · System Design',
 
 	skills_backend_label: 'Backend',
-	skills_backend_skills: 'Node.js · NestJS · Laravel · PHP · Python · Strapi',
+	skills_backend_skills: 'Node.js · NestJS · Laravel · Django · FastAPI · PHP · Python · Strapi',
 
 	skills_frontend_label: 'Frontend',
 	skills_frontend_skills:

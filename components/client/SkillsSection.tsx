@@ -25,7 +25,7 @@ const SKILLS_CATEGORIES: Array<{
 		labelKey: 'skills_backend_label',
 		labelEn: 'Backend',
 		skillsKey: 'skills_backend_skills',
-		skillsEn: 'Node.js · NestJS · Laravel · PHP · Python · Strapi',
+		skillsEn: 'Node.js · NestJS · Laravel · Django · FastAPI · PHP · Python · Strapi',
 	},
 	{
 		id: 'frontend',
