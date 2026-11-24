@@ -12,8 +12,6 @@ Senior Product and Full Stack Engineer with 13+ years of experience building pay
 
 Lead developer of Carteira, Investidor10's portfolio product serving 24,000+ users daily, with real-time updates and AI/MCP integrations. Previously helped scale Payt's payment platform to approximately R$6.5M (~US$1.3M) in peak monthly transaction volume.
 
-Available for remote contract work (B2B invoicing), part-time or full-time, with European and Brazilian time-zone overlap.
-
 ## Core Skills
 
 **Languages:** TypeScript, JavaScript, PHP; Python (applied in AI and automation projects)
