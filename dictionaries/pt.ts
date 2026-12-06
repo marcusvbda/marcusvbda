@@ -203,6 +203,10 @@ const ptBR: Record<string, string> = {
 	edu_futureLearning_description:
 		'Future Learning — 25 semanas (Março de 2025 – Julho de 2026)',
 
+	edu_awsPromptEngineering_title: 'Essentials of Prompt Engineering',
+	edu_awsPromptEngineering_description:
+		'Amazon Web Services (AWS) (Dezembro de 2026)',
+
 	// skills
 	'Skills & Technologies': 'Habilidades & Tecnologias',
 	'Technical Expertise': 'Conhecimentos Técnicos',

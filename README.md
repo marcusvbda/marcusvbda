@@ -76,6 +76,6 @@ Remote, contract | October 2018 - October 2023 | Fintech startup focused on paym
 
 **Education:** Technologist Degree (Tecnólogo) in Systems Analysis and Development, Universidade de Marília (UNIMAR), Brazil | 2013 - 2016
 
-**Certifications:** Supervised Machine Learning: Regression and Classification (DeepLearning.AI & Stanford, Coursera) | CS50's Introduction to AI with Python (Harvard, edX) | English for Career Development, C1 level, 3 x 25 weeks (Future Learning Dublin)
+**Certifications:** Essentials of Prompt Engineering (AWS, Dec 2026) | Supervised Machine Learning: Regression and Classification (DeepLearning.AI & Stanford, Coursera) | CS50's Introduction to AI with Python (Harvard, edX) | English for Career Development, C1 level, 3 x 25 weeks (Future Learning Dublin)
 
 **Languages:** Portuguese (native), English (full professional; C1-level coursework in Dublin)

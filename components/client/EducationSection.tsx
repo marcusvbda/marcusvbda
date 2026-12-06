@@ -39,6 +39,13 @@ const EDUCATION: Array<{
 		descKey: 'edu_futureLearning_description',
 		descEn: 'Future Learning — 25 weeks (March 2025 – July 2026)',
 	},
+	{
+		id: 'awsPromptEngineering',
+		titleKey: 'edu_awsPromptEngineering_title',
+		titleEn: 'Essentials of Prompt Engineering',
+		descKey: 'edu_awsPromptEngineering_description',
+		descEn: 'Amazon Web Services (AWS) (December 2026)',
+	},
 ];
 
 const containerVariants: Variants = {

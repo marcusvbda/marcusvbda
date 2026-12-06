@@ -203,6 +203,10 @@ const en: Record<string, string> = {
 	edu_futureLearning_description:
 		'Future Learning — 25 weeks (March 2025 – July 2026)',
 
+	edu_awsPromptEngineering_title: 'Essentials of Prompt Engineering',
+	edu_awsPromptEngineering_description:
+		'Amazon Web Services (AWS) (December 2026)',
+
 	// skills
 	'Skills & Technologies': 'Skills & Technologies',
 	'Technical Expertise': 'Technical Expertise',

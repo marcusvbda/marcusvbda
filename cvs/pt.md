@@ -76,6 +76,6 @@ Remoto, contrato | Outubro de 2018 - Outubro de 2023 | Fintech focada em infraes
 
 **Formação:** Tecnólogo em Análise e Desenvolvimento de Sistemas, Universidade de Marília (UNIMAR) | 2013 - 2016
 
-**Certificados:** Supervised Machine Learning: Regression and Classification (DeepLearning.AI e Stanford, Coursera) | CS50's Introduction to AI with Python (Harvard, edX) | English for Career Development, nível C1, 3 x 25 semanas (Future Learning Dublin)
+**Certificados:** Essentials of Prompt Engineering (AWS, dez. 2026) | Supervised Machine Learning: Regression and Classification (DeepLearning.AI e Stanford, Coursera) | CS50's Introduction to AI with Python (Harvard, edX) | English for Career Development, nível C1, 3 x 25 semanas (Future Learning Dublin)
 
 **Idiomas:** português (nativo), inglês (profissional fluente; cursos de nível C1 em Dublin)
