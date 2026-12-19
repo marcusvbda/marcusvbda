@@ -111,11 +111,11 @@ const en: Record<string, string> = {
 		"Institutional website, advance ticket sales with QR-code entry validation and party rental contracts with digital signature. A WhatsApp AI agent handles around 20 conversations a day, answering prices, opening hours and party questions with live data from the site's API, and hands conversations to staff with a summary.",
 	proj_talentlabs_description:
 		'A Gravity Labs product, a job-search platform with 250 users and more than 25,000 postings collected. It gathers postings from several sources, uses an LLM to extract structured data from each one, and adapts the CV and cover letter to the chosen role.',
-	proj_investidor10_description:
-		"Technical owner of Carteira, Investidor10's portfolio product, and the main reference for architecture decisions and code review. Led its migration from React Router to Next.js, and built AI and MCP integrations for bots and portfolio insights. The platform has reached 24,000 visits in a single day.",
-	proj_parceiro_description:
-		'A training and certification platform for the construction industry (online courses, automated assessments, digital certificates) with about 1,500 active users. Built at Diwe, a software consultancy serving large Brazilian organisations.',
 
+	proj_other_investidor10_description:
+		"Carteira, the platform's portfolio product: technical owner, migration from React Router to Next.js, AI and MCP integrations. Reached 24,000 visits in a single day.",
+	proj_other_parceiro_description:
+		'Training and certification platform for the construction industry, with about 1,500 active users. Built at Diwe.',
 	proj_other_trakk_description:
 		'A goals and tasks app with its own MCP server, so AI assistants can read and update the goals. In production and in daily use.',
 	proj_other_bria_description:

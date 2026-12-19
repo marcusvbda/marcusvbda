@@ -52,21 +52,19 @@ const FEATURED: FeaturedProject[] = [
 		tech: 'Laravel, Filament, Reverb, OpenAI, Python',
 		url: 'https://talentlabs.tech',
 	},
+];
+
+const OTHERS: Project[] = [
 	{
 		id: 'investidor10',
 		title: 'Investidor10',
-		image: '/projects/investidor10.png',
 		tech: 'TypeScript, React 19, Next.js, React Native, Node.js, Laravel, Redis, WebSockets, MCP',
 	},
 	{
 		id: 'parceiro',
 		title: 'Parceiro da Construção',
-		image: '/projects/parceiro.png',
 		tech: 'React, WordPress, Laravel, MySQL, Redis, Docker',
 	},
-];
-
-const OTHERS: Project[] = [
 	{
 		id: 'trakk',
 		title: 'Trakk',

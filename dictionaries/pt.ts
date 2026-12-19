@@ -112,11 +112,11 @@ const ptBR: Record<string, string> = {
 		'Site institucional, venda antecipada de ingressos com liberação de entrada por leitura de QR code e contratos de locação para festas com assinatura digital. Um agente de IA no WhatsApp atende cerca de 20 conversas por dia respondendo preços, horários e dúvidas de festas com dados em tempo real da API do site, e passa a conversa para a equipe com um resumo.',
 	proj_talentlabs_description:
 		'Produto da Gravity Labs, plataforma de busca de vagas com 250 usuários e mais de 25.000 vagas já coletadas. Coleta vagas de várias fontes, usa um LLM para extrair dados estruturados de cada uma e adapta currículo e carta de apresentação para a vaga escolhida.',
-	proj_investidor10_description:
-		'Responsável técnico pela Carteira, produto de portfólio da Investidor10, e principal referência em decisões de arquitetura e code review. Conduzi a migração de React Router para Next.js e construí integrações de IA e MCP para bots e insights sobre a carteira do usuário. A plataforma já registrou 24.000 acessos em um único dia.',
-	proj_parceiro_description:
-		'Plataforma de treinamento e certificação para a construção civil (cursos online, avaliações automatizadas, certificados digitais) com cerca de 1.500 usuários ativos. Desenvolvida na Diwe, consultoria de software para grandes empresas brasileiras.',
 
+	proj_other_investidor10_description:
+		'Carteira, produto de portfólio da plataforma: responsável técnico, migração de React Router para Next.js, integrações de IA e MCP. Já registrou 24.000 acessos em um único dia.',
+	proj_other_parceiro_description:
+		'Plataforma de treinamento e certificação para a construção civil, com cerca de 1.500 usuários ativos. Desenvolvida na Diwe.',
 	proj_other_trakk_description:
 		'App de metas e tarefas com servidor MCP próprio, para assistentes de IA lerem e atualizarem as metas. Em produção e em uso diário.',
 	proj_other_bria_description:
