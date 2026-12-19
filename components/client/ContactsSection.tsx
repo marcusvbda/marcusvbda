@@ -85,10 +85,7 @@ export default function ContactsSection() {
 						{t("Let's Build Something Great", "Let's Build Something Great")}
 					</p>
 					<p className="text-muted-foreground max-w-2xl mx-auto">
-						{t(
-							'contactDescription',
-							"I'm always interested in hearing about new opportunities, innovative projects, or just having a chat about technology and software engineering.",
-						)}
+						{t('contactDescription')}
 					</p>
 				</motion.div>
 

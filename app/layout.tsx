@@ -29,13 +29,14 @@ export const viewport = {
 
 export async function generateMetadata(): Promise<Metadata> {
 	const title = 'Marcus Vinicius Bassalobre de Assis';
-	const description = 'Full Stack Engineer building AI agents';
+	const description =
+		'Senior Full Stack Engineer | Laravel, React, PostgreSQL | AI-assisted development';
 
 	return {
 		title,
 		description,
 		keywords:
-			'Full stack engineer, AI agents, LLM, MCP, React, Next.js, Laravel, TypeScript, Dublin',
+			'Senior full stack engineer, Laravel, React, PostgreSQL, AI-assisted development, Next.js, TypeScript, Dublin',
 		authors: [{ name: title }],
 		openGraph: {
 			title: `${title} - ${description}`,

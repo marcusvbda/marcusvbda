@@ -1,143 +1,30 @@
 'use client';
 
-import { Briefcase } from 'lucide-react';
-import { ReactNode } from 'react';
+import { Briefcase, ExternalLink } from 'lucide-react';
+import { Fragment, ReactNode } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Badge } from '@/components/ui/badge';
 import { useLanguage } from '@/contexts/language-context';
 import { motion, type Variants } from 'framer-motion';
 
+// All copy lives in dictionaries/{en,pt}.ts, fed from cvs/{en,pt}.md.
 const EXPERIENCES: Array<{
 	id: string;
-	company: string;
-	roleKey: string;
-	roleEn: string;
-	periodKey: string;
-	periodEn: string;
-	locationKey?: string;
-	locationEn?: string;
-	descKey?: string;
-	descEn?: string;
+	techStack?: boolean;
+	url?: string;
 }> = [
-	{
-		id: 'investidor10',
-		company: 'Investidor10',
-		roleKey: 'exp_investidor10_role',
-		roleEn: 'Senior Full Stack Engineer',
-		periodKey: 'exp_investidor10_period',
-		periodEn: 'November 2023 – Present',
-		locationKey: 'exp_investidor10_location',
-		locationEn: 'Rio de Janeiro, Brazil',
-		descKey: 'exp_investidor10_description',
-		descEn:
-			"• Lead developer and owner of Carteira, the portfolio product serving 24,000+ users daily. Most senior engineer on the product: technical reference for architecture decisions and code review.\n• Built real-time updates (WebSockets, caching, Redis) and AI/MCP integrations for bots and intelligent insights.\n• Contributed to the migration of the product from a Laravel monolith to React 19, Next.js, and an offline-first React Native app.\n• Designed and developed the Income Tax product for Brazil's annual tax season.",
-	},
-	{
-		id: 'bria',
-		company: 'BRIA – Brazil Ireland Association',
-		roleKey: 'exp_bria_role',
-		roleEn: 'Software Engineer & Product Developer',
-		periodKey: 'exp_bria_period',
-		periodEn: 'January 2026 – Present',
-		locationKey: 'exp_bria_location',
-		locationEn: 'Dublin, Ireland',
-		descKey: 'exp_bria_description',
-		descEn:
-			"• Software engineer and product developer for BRIA's website and internal tools, supporting its operations and community programmes.\n• Built the multilingual institutional website with Next.js and Strapi: responsive, SEO-friendly, with content the team manages without code.\n• Build internal tools and integrations for the association's operations and community initiatives.\n• Work directly with stakeholders to turn requirements into working software and iterate on real usage and feedback.",
-	},
-	{
-		id: 'vega',
-		company: 'Vega Checkout',
-		roleKey: 'exp_vega_role',
-		roleEn: 'Full Stack Engineer',
-		periodKey: 'exp_vega_period',
-		periodEn: 'January 2024 – July 2025',
-		locationKey: 'exp_vega_location',
-		locationEn: 'Barueri, São Paulo, Brazil',
-		descKey: 'exp_vega_description',
-		descEn:
-			'• Completed the migration of the legacy ASP.NET MVC system to Laravel and Alpine.js after the acquisition by Monetizze.\n• Migrated the per-client configurable payment gateway layer, covering 50+ gateway options.\n• Maintained high-volume payment flows and integrations with multiple gateways, focusing on transaction reliability and platform stability.',
-	},
-	{
-		id: 'diwe',
-		company: 'DIWE',
-		roleKey: 'exp_diwe_role',
-		roleEn: 'Full Stack Engineer',
-		periodKey: 'exp_diwe_period',
-		periodEn: 'June 2021 – April 2024',
-		locationKey: 'exp_diwe_location',
-		locationEn: 'Joinville, Santa Catarina, Brazil',
-		descKey: 'exp_diwe_description',
-		descEn:
-			'• Full stack engineer at an enterprise software consultancy serving large Brazilian organisations.\n• Delivered 10+ projects for clients including Unimed, Sonex, Quartzolit, Gerdau, Saint-Gobain, Adidas, Construtora Planeta, Branco, and Intelbras.\n• Designed and built Parceiro da Construção, a training and certification platform for the construction industry (online courses, automated assessments, digital certificates) with about 1,500 active users.\n• Contributed to architecture and system design decisions across multiple technology stacks.',
-	},
-	{
-		id: 'otimize',
-		company: 'Otimize / Payt',
-		roleKey: 'exp_otimize_role',
-		roleEn: 'Full Stack Engineer',
-		periodKey: 'exp_otimize_period',
-		periodEn: 'October 2018 – October 2023',
-		locationKey: 'exp_otimize_location',
-		locationEn: 'São Paulo, Brazil',
-		descKey: 'exp_otimize_description',
-		descEn:
-			'• Full stack engineer on the core payment platform of a fintech startup, in a team of five developers.\n• Built transaction processing, retries, webhooks, payment provider integrations, and asynchronous queues.\n• Helped scale the platform from MVP to approximately R$6.5M (~US$1.3M) in peak monthly transaction volume.\n• Built anti-fraud workflows that, together with the post-sale and support process, cut fraud and chargeback cases by more than 60%.\n• Worked on microservices, APIs, and event-driven systems for high-volume transaction processing.',
-	},
-	{
-		id: 'umar',
-		company: 'Universidade de Marília',
-		roleKey: 'exp_umar_role',
-		roleEn: 'Software Owner (CRM Full Stack Developer)',
-		periodKey: 'exp_umar_period',
-		periodEn: 'October 2017 – September 2023',
-		locationKey: 'exp_umar_location',
-		locationEn: 'Marília, São Paulo, Brazil',
-	},
-	{
-		id: 'copysupply',
-		company: 'Copy Supply',
-		roleKey: 'exp_copysupply_role',
-		roleEn: 'Software Developer (ASP.NET MVC)',
-		periodKey: 'exp_copysupply_period',
-		periodEn: 'December 2017 – October 2018',
-		locationKey: 'exp_copysupply_location',
-		locationEn: 'São Paulo, Brazil',
-	},
-	{
-		id: 'aliveit',
-		company: 'alive it',
-		roleKey: 'exp_aliveit_role',
-		roleEn: 'Developer (PHP, C++, Firebird)',
-		periodKey: 'exp_aliveit_period',
-		periodEn: 'October 2014 – December 2017',
-		locationKey: 'exp_aliveit_location',
-		locationEn: 'Marília, São Paulo, Brazil',
-	},
-	{
-		id: 'masterel',
-		company: 'Mastersel',
-		roleKey: 'exp_masterel_role',
-		roleEn: 'C++ Developer',
-		periodKey: 'exp_masterel_period',
-		periodEn: 'October 2010 – October 2013',
-		locationKey: 'exp_masterel_location',
-		locationEn: 'Marília, São Paulo, Brazil',
-	},
+	{ id: 'investidor10', techStack: true },
+	{ id: 'gravitylabs', url: 'https://www.gravitylabs.com.br/' },
+	{ id: 'vega' },
+	{ id: 'diwe' },
+	{ id: 'payt' },
 ];
 
-const RECENT_IDS = new Set([
-	'investidor10',
-	'bria',
-	'vega',
-	'diwe',
-	'otimize',
-]);
+const EARLIER_IDS = ['umar', 'copysupply', 'aliveit', 'masterel'];
 
 const containerVariants: Variants = {
 	hidden: {},
-	visible: {
-		transition: { staggerChildren: 0.12 },
-	},
+	visible: { transition: { staggerChildren: 0.12 } },
 };
 
 const cardVariants: Variants = {
@@ -159,11 +46,21 @@ const rowVariants: Variants = {
 	visible: { opacity: 1, x: 0, transition: { duration: 0.4, ease: 'easeOut' } },
 };
 
+// Renders **bold** segments from the dictionary text.
+function renderInline(text: string): ReactNode {
+	return text.split(/(\*\*[^*]+\*\*)/).map((part, i) =>
+		part.startsWith('**') && part.endsWith('**') ? (
+			<strong key={i} className="text-foreground font-semibold">
+				{part.slice(2, -2)}
+			</strong>
+		) : (
+			<Fragment key={i}>{part}</Fragment>
+		),
+	);
+}
+
 export default function Experiences(): ReactNode {
 	const { t } = useLanguage();
-
-	const recentExps = EXPERIENCES.filter((e) => RECENT_IDS.has(e.id));
-	const earlierExps = EXPERIENCES.filter((e) => !RECENT_IDS.has(e.id));
 
 	return (
 		<section id="experience" className="section-padding">
@@ -178,8 +75,8 @@ export default function Experiences(): ReactNode {
 					<h2 className="text-3xl md:text-4xl font-bold mb-4">
 						{t('Experience')}
 					</h2>
-					<p className="text-lg text-muted-foreground">
-						{t('Career Journey', 'Career Journey')}
+					<p className="text-muted-foreground max-w-2xl mx-auto">
+						{t('exp_intro')}
 					</p>
 				</motion.div>
 
@@ -190,7 +87,7 @@ export default function Experiences(): ReactNode {
 					whileInView="visible"
 					viewport={{ once: true, amount: 0.1 }}
 				>
-					{recentExps.map((exp) => (
+					{EXPERIENCES.map((exp) => (
 						<motion.div key={`xp_${exp.id}`} variants={cardVariants}>
 							<motion.div
 								whileHover={{ scale: 1.01, y: -3 }}
@@ -198,31 +95,58 @@ export default function Experiences(): ReactNode {
 							>
 								<Card>
 									<CardHeader>
-										<div className="flex items-start justify-between gap-4">
-											<div className="space-y-1 flex-1">
-												<CardTitle className="text-2xl flex items-center gap-2">
-													<Briefcase className="h-5 w-5 text-accent" />
-													{exp.company}
-												</CardTitle>
-												<p className="text-lg font-semibold text-accent">
-													{t(exp.roleKey, exp.roleEn)}
-												</p>
-												<p className="text-sm text-muted-foreground">
-													{t(exp.periodKey, exp.periodEn)}
-													{exp.locationKey && exp.locationEn && (
-														<>
-															{' · '}
-															{t(exp.locationKey, exp.locationEn)}
-														</>
-													)}
-												</p>
-											</div>
+										<div className="space-y-1">
+											<CardTitle className="text-2xl flex items-center gap-2">
+												<Briefcase className="h-5 w-5 text-accent" />
+												{exp.url ? (
+													<a
+														href={exp.url}
+														target="_blank"
+														rel="noopener noreferrer"
+														className="inline-flex items-center gap-2 hover:underline"
+													>
+														{t(`exp_${exp.id}_company`)}
+														<ExternalLink className="h-4 w-4" />
+													</a>
+												) : (
+													t(`exp_${exp.id}_company`)
+												)}
+											</CardTitle>
+											<p className="text-lg font-semibold text-accent">
+												{t(`exp_${exp.id}_role`)}
+											</p>
+											<p className="text-sm text-muted-foreground">
+												{t(`exp_${exp.id}_period`)}
+												{' · '}
+												{t(`exp_${exp.id}_meta`)}
+											</p>
+											<p className="text-sm text-muted-foreground">
+												{t(`exp_${exp.id}_about`)}
+											</p>
 										</div>
 									</CardHeader>
 									<CardContent className="space-y-4">
-										<p className="text-muted-foreground leading-relaxed whitespace-pre-line">
-											{exp.descKey && t(exp.descKey, exp.descEn)}
-										</p>
+										<ul className="space-y-2 text-muted-foreground leading-relaxed">
+											{t(`exp_${exp.id}_description`)
+												.split('\n')
+												.map((line: string, i: number) => (
+													<li key={i} className="flex gap-2">
+														<span aria-hidden>•</span>
+														<span>{renderInline(line)}</span>
+													</li>
+												))}
+										</ul>
+										{exp.techStack && (
+											<div className="flex flex-wrap gap-2">
+												{t(`exp_${exp.id}_techStack`)
+													.split(', ')
+													.map((tech: string) => (
+														<Badge key={tech} variant="secondary">
+															{tech}
+														</Badge>
+													))}
+											</div>
+										)}
 									</CardContent>
 								</Card>
 							</motion.div>
@@ -238,7 +162,27 @@ export default function Experiences(): ReactNode {
 					transition={{ duration: 0.5, ease: 'easeOut' }}
 				>
 					<h3 className="text-lg font-semibold text-muted-foreground mb-6 border-b border-border pb-2">
-						{t('Earlier Experience', 'Earlier Experience')}
+						{t('exp_volunteering_label')}
+					</h3>
+					<div className="space-y-1 pb-8">
+						<p>
+							<span className="font-medium text-foreground">
+								{t('exp_bria_company')}
+							</span>
+							<span className="text-muted-foreground">
+								{' · '}
+								<span className="text-accent text-sm">{t('exp_bria_role')}</span>
+								{' · '}
+								<span className="text-sm">{t('exp_bria_period')}</span>
+							</span>
+						</p>
+						<p className="text-muted-foreground leading-relaxed">
+							{t('exp_bria_description')}
+						</p>
+					</div>
+
+					<h3 className="text-lg font-semibold text-muted-foreground mb-6 border-b border-border pb-2">
+						{t('Earlier Experience')}
 					</h3>
 					<motion.div
 						className="space-y-4"
@@ -247,26 +191,25 @@ export default function Experiences(): ReactNode {
 						whileInView="visible"
 						viewport={{ once: true, amount: 0.1 }}
 					>
-						{earlierExps.map((exp) => (
+						{EARLIER_IDS.map((id) => (
 							<motion.div
-								key={`xp_${exp.id}`}
+								key={`xp_${id}`}
 								variants={rowVariants}
 								className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 py-3 border-b border-border/40 last:border-0"
 							>
 								<div>
 									<span className="font-medium text-foreground">
-										{exp.company}
+										{t(`exp_${id}_company`)}
 									</span>
 									<span className="text-muted-foreground">
-										{' '}
-										·{' '}
+										{' · '}
 										<span className="text-accent text-sm">
-											{t(exp.roleKey, exp.roleEn)}
+											{t(`exp_${id}_role`)}
 										</span>
 									</span>
 								</div>
 								<span className="text-sm text-muted-foreground whitespace-nowrap">
-									{t(exp.periodKey, exp.periodEn)}
+									{t(`exp_${id}_period`)}
 								</span>
 							</motion.div>
 						))}

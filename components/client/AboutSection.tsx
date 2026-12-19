@@ -37,12 +37,6 @@ export default function About(): ReactNode {
 					<h2 className="text-3xl md:text-4xl font-bold mb-4">
 						{t('About me')}
 					</h2>
-					<p className="text-lg text-muted-foreground">
-						{t(
-							'about',
-							'Full stack engineer building payment, fintech, and investment products end to end, and AI agents that run in production.',
-						)}
-					</p>
 				</motion.div>
 
 				<div className="md:grid-cols-12 gap-12 items-center grid">
@@ -75,10 +69,7 @@ export default function About(): ReactNode {
 						whileInView="visible"
 						viewport={{ once: true, amount: 0.3 }}
 					>
-						{t(
-							'aboutDescription',
-							'Full stack engineer with 13+ years building payment, fintech, and investment products end to end, and today AI agents that run in production.',
-						)
+						{t('aboutDescription')
 							.split('\n')
 							.map((x: string, key: number) => (
 								<p

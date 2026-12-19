@@ -67,8 +67,8 @@ export default function Hero({ content }: any): ReactNode {
 							<h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
 								Marcus Vinicius Bassalobre de Assis
 							</h1>
-							<h2 className="text-2xl md:text-3xl font-semibold text-accent">
-								{t('hero_role', 'Full Stack Engineer building AI agents')}
+							<h2 className="text-lg md:text-xl font-semibold text-accent">
+								{t('hero_role')}
 							</h2>
 							<p className="text-sm text-muted-foreground flex items-center gap-2">
 								<span className="inline-block w-2 h-2 bg-accent rounded-full animate-pulse" />
@@ -80,10 +80,7 @@ export default function Hero({ content }: any): ReactNode {
 							className="text-lg text-muted-foreground leading-relaxed max-w-xl"
 							variants={itemVariants}
 						>
-							{t(
-								'bio',
-								'Full stack engineer with 13+ years building payment, fintech, and investment products end to end, and today AI agents that run in production.'
-							)}
+							{t('bio')}
 						</motion.p>
 
 						<motion.div

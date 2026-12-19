@@ -152,43 +152,9 @@ function CVDocument({ nodes }: { nodes: Node[] }) {
 	);
 }
 
-type Availability = 'contract' | 'fulltime';
-
-// Optional availability line, added to the end of the Summary only when the
-// caller asks for it (?availability=contract|fulltime). Omitted by default so
-// each CV is tailored to the kind of role it is sent for.
-const AVAILABILITY: Record<'en' | 'pt', Record<Availability, string>> = {
-	en: {
-		contract:
-			'Available for remote contract work (B2B invoicing), part-time or full-time, with European and Brazilian time-zone overlap.',
-		fulltime:
-			'Available for full-time remote roles, with European and Brazilian time-zone overlap.',
-	},
-	pt: {
-		contract:
-			'Disponível para contratos remotos (PJ, com nota fiscal), meio período ou tempo integral, com sobreposição de fuso com Europa e Brasil.',
-		fulltime:
-			'Disponível para posições remotas em tempo integral, com sobreposição de fuso com Europa e Brasil.',
-	},
-};
-
-function withAvailability(nodes: Node[], text: string): Node[] {
-	const h2Indexes = nodes.flatMap((n, i) => (n.type === 'h2' ? [i] : []));
-	// Insert right before the section that follows the Summary.
-	const insertAt = h2Indexes[1];
-	if (insertAt === undefined) return nodes;
-	return [
-		...nodes.slice(0, insertAt),
-		{ type: 'paragraph', segments: [{ bold: false, text }] },
-		{ type: 'blank' },
-		...nodes.slice(insertAt),
-	];
-}
-
 export async function GET(request: NextRequest) {
 	const lang = request.nextUrl.searchParams.get('lang') ?? 'en';
 	const safeLang = ['en', 'pt'].includes(lang) ? lang : 'en';
-	const availability = request.nextUrl.searchParams.get('availability');
 
 	let content: string;
 	try {
@@ -200,13 +166,7 @@ export async function GET(request: NextRequest) {
 		return NextResponse.json({ error: 'CV file not found' }, { status: 404 });
 	}
 
-	let nodes = parseMarkdown(content);
-	if (availability === 'contract' || availability === 'fulltime') {
-		nodes = withAvailability(
-			nodes,
-			AVAILABILITY[safeLang as 'en' | 'pt'][availability],
-		);
-	}
+	const nodes = parseMarkdown(content);
 	const buffer = await renderToBuffer(<CVDocument nodes={nodes} />);
 	const filename = `Marcus_Vinicius_Bassalobre_Software_Engineer_${safeLang.toUpperCase()}.pdf`;
 

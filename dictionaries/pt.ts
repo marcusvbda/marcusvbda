@@ -1,12 +1,5 @@
+// Fonte de verdade do conteúdo: /cvs/pt.md. Manter em sincronia com /dictionaries/en.ts.
 const ptBR: Record<string, string> = {
-	// info (CV header)
-	info_name: 'Marcus Vinicius Bassalobre de Assis',
-	info_email: 'bassalobre.vinicius@gmail.com',
-	info_site: 'mvbassalobre.com',
-	info_linkedin: 'linkedin.com/in/mvbassalobre',
-	info_github: 'github.com/marcusvbda',
-	cv_title: 'Engenheiro de Produto Sênior | Full Stack e Agentes de IA',
-
 	// navbar
 	About: 'Sobre',
 	Experience: 'Experiência',
@@ -17,10 +10,11 @@ const ptBR: Record<string, string> = {
 
 	// hero
 	"Hi, I'm": 'Olá, eu sou',
-	hero_role: 'Engenheiro Full Stack construindo agentes de IA',
+	hero_role:
+		'Engenheiro Full Stack Sênior | Laravel, React, PostgreSQL | Desenvolvimento assistido por IA',
 	location: 'Dublin, Irlanda',
 
-	bio: 'Engenheiro full stack com mais de 13 anos transformando problemas complexos em produtos que as pessoas realmente usam. Da arquitetura ao deploy, construo sistemas de pagamentos, fintech e investimentos e, hoje, agentes de IA que rodam em produção.',
+	bio: 'Engenheiro full stack sênior com mais de 13 anos construindo produtos web de ponta a ponta, da arquitetura ao deploy, a maior parte em sistemas transacionais de alto volume.',
 
 	checkCv: 'Ver meu currículo',
 	cta: 'Entre em contato',
@@ -28,243 +22,173 @@ const ptBR: Record<string, string> = {
 
 	// about
 	'About me': 'Sobre mim',
-	Summary: 'Resumo',
-
-	about:
-		'Engenheiro full stack construindo produtos de pagamentos, fintech e investimentos de ponta a ponta, e agentes de IA que rodam em produção.',
 
 	aboutDescription:
-		'Tenho mais de 13 anos construindo produtos de pagamentos, fintech e investimentos de ponta a ponta e, hoje, agentes de IA que rodam em produção.\n\nSou desenvolvedor líder da Carteira no Investidor10, que atende mais de 24.000 usuários por dia. Antes, ajudei a escalar a plataforma de pagamentos da Payt do MVP a cerca de R$6,5 milhões em volume mensal, com fluxos antifraude que cortaram fraudes e chargebacks em mais de 60%.\n\nTrabalho principalmente com TypeScript, PHP, Python, React, Next.js, Node.js e Laravel, e uso agentes de código com IA no dia a dia. Moro em Dublin, Irlanda, e estou disponível para contratos remotos, com sobreposição de fuso europeu e brasileiro.',
+		'Engenheiro full stack sênior com mais de 13 anos construindo produtos web de ponta a ponta, da arquitetura ao deploy, a maior parte em sistemas transacionais de alto volume.\n\nRespondo tecnicamente pela Carteira, produto de portfólio da Investidor10 que já registrou 24.000 acessos em um único dia, e conduzi a migração que preparou o produto para essa escala. Na Payt, ajudei a escalar a plataforma de pagamentos até cerca de R$6,5 milhões em volume mensal de transações no pico.\n\nEntrego com apoio de IA e reviso cada linha antes de subir: o protótipo de um cliente virou sistema completo em produção em uma semana.',
 
 	// experience
-	'Career Journey': 'Trajetória Profissional',
+	exp_intro:
+		'Atuo como prestador de serviços (PJ), por isso alguns contratos abaixo foram simultâneos.',
 	Present: 'Atual',
 
-	exp_investidor10_role: 'Engenheiro Full Stack Sênior',
 	exp_investidor10_company: 'Investidor10',
-	exp_investidor10_period: 'Novembro de 2023 – Atual',
-	exp_investidor10_location: 'Rio de Janeiro, Brasil',
-
+	exp_investidor10_role: 'Engenheiro Full Stack Sênior',
+	exp_investidor10_period: 'Novembro de 2023 - Atual',
+	exp_investidor10_meta: 'Remoto, contrato',
+	exp_investidor10_about:
+		'Plataforma de investimentos utilizada por investidores na América Latina',
 	exp_investidor10_description:
-		'• Desenvolvedor líder e responsável pela Carteira, produto de carteira que atende mais de 24.000 usuários por dia. Engenheiro mais sênior do produto: referência técnica para decisões de arquitetura e code review.\n• Construí atualizações em tempo real (WebSockets, cache, Redis) e integrações de IA/MCP para bots e insights inteligentes.\n• Participei da migração do produto de um monólito Laravel para React 19, Next.js e um app React Native offline-first.\n• Projetei e desenvolvi o produto de Imposto de Renda para o período anual de declaração no Brasil.',
-
+		'Responsável técnico pela Carteira, produto de portfólio da plataforma, e principal referência em decisões de arquitetura e code review.\nConduzi a migração da Carteira de React Router para Next.js quando o produto parou de dar conta do crescimento: server side e cache no front, cache no backend, substituição de polling por WebSockets, otimização de queries e requisições, server components, imports assíncronos e otimização de imagens. A plataforma já registrou 24.000 acessos em um único dia.\nConstruí integrações de IA e MCP para bots e insights sobre a carteira do usuário.\nProjetei e desenvolvi o produto de Imposto de Renda para o período anual de declaração no Brasil.',
 	exp_investidor10_techStack:
-		'TypeScript, React 19, Next.js, React Native, Node.js, Laravel, Redis, WebSockets, MCP, APIs da OpenAI/Anthropic',
+		'TypeScript, React 19, Next.js, React Native, Node.js, Laravel, Redis, WebSockets, MCP',
 
-	exp_bria_role: 'Engenheiro de Software e Desenvolvedor de Produto',
-	exp_bria_company: 'BRIA – Brazil Ireland Association',
-	exp_bria_period: 'Janeiro de 2026 – Atual',
-	exp_bria_location: 'Dublin, Irlanda',
-	exp_bria_description:
-		'• Engenheiro de software e desenvolvedor de produto do site e das ferramentas internas da BRIA, apoiando as operações e os programas da comunidade.\n• Construí o site institucional multilíngue com Next.js e Strapi: responsivo, otimizado para SEO e com conteúdo que a equipe gerencia sem código.\n• Construo ferramentas internas e integrações para as operações e as iniciativas da comunidade da associação.\n• Trabalho diretamente com os stakeholders para transformar requisitos em software funcional e iterar com base no uso real e no feedback.',
-	exp_bria_techStack: 'Next.js, Strapi',
+	exp_gravitylabs_company: 'Gravity Labs',
+	exp_gravitylabs_role: 'Fundador e Engenheiro Full Stack',
+	exp_gravitylabs_period: 'Março de 2024 - Atual',
+	exp_gravitylabs_meta: 'Remoto',
+	exp_gravitylabs_about:
+		'Consultoria de tecnologia e IA; software sob medida, automação e agentes',
+	exp_gravitylabs_description:
+		'**Maison Móveis Planejados** (em produção): sistema de projeto de móveis planejados construído a partir do protótipo HTML do cliente e entregue em uma semana. Edição de projetos em 3D, lista de peças com medida final, plano de corte otimizado por chapa (guilhotina, serra, refilo e sentido do veio), etiquetas QR por peça e orçamento recalculado a partir do desenho; ficha pública da peça por QR para o montador consultar no celular. Laravel Go, Inertia/React, PostgreSQL, Docker em VPS, com 2FA e isolamento de dados por cliente.\n**Divercity** (em produção): site institucional, venda antecipada de ingressos com liberação de entrada por leitura de QR code e contratos de locação para festas com assinatura digital (Next.js, Supabase, Vercel); agente de IA no WhatsApp que atende cerca de 20 conversas por dia respondendo preços, horários e dúvidas de festas com dados em tempo real da API do site, e passa a conversa para a equipe com um resumo (n8n, WAHA, OpenAI, PostgreSQL).\nConduzo cada projeto de ponta a ponta: levantamento com o cliente, arquitetura, desenvolvimento, deploy e manutenção.',
 
-	exp_vega_role: 'Engenheiro Full Stack',
 	exp_vega_company: 'Vega Checkout',
-	exp_vega_period: 'Janeiro de 2024 – Julho de 2025',
-	exp_vega_location: 'Barueri, São Paulo, Brasil',
-
+	exp_vega_role: 'Engenheiro Full Stack',
+	exp_vega_period: 'Janeiro de 2024 - Julho de 2025',
+	exp_vega_meta: 'Remoto, contrato meio período',
+	exp_vega_about:
+		'Plataforma de checkout e pagamentos, adquirida pela Monetizze',
 	exp_vega_description:
-		'• Concluí a migração do sistema legado em ASP.NET MVC para Laravel e Alpine.js após a aquisição pela Monetizze.\n• Migrei a camada de gateways de pagamento configuráveis por cliente, cobrindo mais de 50 opções de gateway.\n• Mantive fluxos de pagamento de alto volume e integrações com vários gateways, com foco em confiabilidade das transações e estabilidade da plataforma.',
+		'Concluí a migração do sistema legado em ASP.NET MVC para Laravel e Alpine.js após a aquisição pela Monetizze.\nMigrei a camada de gateways de pagamento configuráveis por cliente, com mais de 50 opções de gateway.\nMantive fluxos de pagamento de alto volume, com foco em confiabilidade das transações e estabilidade da plataforma.',
 
-	exp_vega_techStack:
-		'Laravel, Alpine.js, PHP, integrações com gateways de pagamento',
-
-	exp_otimize_role: 'Engenheiro Full Stack',
-	exp_otimize_company: 'Otimize / Payt',
-	exp_otimize_period: 'Outubro de 2018 – Outubro de 2023',
-	exp_otimize_location: 'São Paulo, Brasil',
-
-	exp_otimize_description:
-		'• Engenheiro full stack na plataforma principal de pagamentos de uma startup de fintech, em um time de cinco desenvolvedores.\n• Construí processamento de transações, retries, webhooks, integrações com provedores de pagamento e filas assíncronas.\n• Ajudei a escalar a plataforma do MVP a aproximadamente R$6,5 milhões (~US$1,3 milhão) em volume mensal de transações no pico.\n• Construí fluxos antifraude que, junto com o processo de pós-venda e suporte, reduziram em mais de 60% os casos de fraude e chargeback.\n• Trabalhei com microsserviços, APIs e sistemas orientados a eventos para processamento de transações em alto volume.',
-
+	exp_diwe_company: 'Diwe',
 	exp_diwe_role: 'Engenheiro Full Stack',
-	exp_diwe_company: 'DIWE',
-	exp_diwe_period: 'Junho de 2021 – Abril de 2024',
-	exp_diwe_location: 'Joinville, Santa Catarina, Brasil',
-
+	exp_diwe_period: 'Junho de 2021 - Abril de 2024',
+	exp_diwe_meta: 'Remoto, contrato',
+	exp_diwe_about:
+		'Consultoria de software para grandes empresas brasileiras',
 	exp_diwe_description:
-		'• Engenheiro full stack em uma consultoria de software para grandes organizações brasileiras.\n• Entreguei mais de 10 projetos para clientes como Unimed, Sonex, Quartzolit, Gerdau, Saint-Gobain, Adidas, Construtora Planeta, Branco e Intelbras.\n• Projetei e construí o Parceiro da Construção, plataforma de treinamento e certificação para a construção civil (cursos online, avaliações automatizadas, certificados digitais) com cerca de 1.500 usuários ativos.\n• Contribuí para decisões de arquitetura e design de sistemas em diversas stacks tecnológicas.',
+		'Entreguei mais de 10 projetos para clientes como Unimed, Gerdau, Saint-Gobain, Adidas, Quartzolit e Intelbras, contribuindo para decisões de arquitetura em várias stacks.\nProjetei e desenvolvi o Parceiro da Construção, plataforma de treinamento e certificação para a construção civil (cursos online, avaliações automatizadas, certificados digitais) com cerca de 1.500 usuários ativos.',
 
-	exp_umar_role: 'Software Owner (Desenvolvedor Full Stack de CRM)',
+	exp_payt_company: 'Payt',
+	exp_payt_role: 'Engenheiro Full Stack',
+	exp_payt_period: 'Outubro de 2018 - Outubro de 2023',
+	exp_payt_meta: 'Remoto, contrato',
+	exp_payt_about:
+		'Fintech focada em infraestrutura para processamento de pagamentos',
+	exp_payt_description:
+		'Desenvolvi a plataforma principal de pagamentos em um time de cinco desenvolvedores: processamento de transações, retentativas, webhooks, integrações com provedores e filas assíncronas.\nAjudei a escalar a plataforma desde o MVP até aproximadamente R$6,5 milhões em volume mensal de transações no pico.\nConstruí fluxos antifraude que, em conjunto com o processo de pós-venda e suporte da empresa, reduziram em mais de 60% os casos de fraude e chargeback.',
+
+	exp_volunteering_label: 'Voluntariado',
+	exp_bria_role: 'Engenheiro de Software e Desenvolvedor de Produto',
+	exp_bria_company: 'Brazil Ireland Association (BRIA), Dublin',
+	exp_bria_period: 'Janeiro de 2026 - Atual',
+	exp_bria_description:
+		'Construí o site institucional multilíngue da BRIA com Next.js e Strapi (responsivo, otimizado para SEO, com conteúdo gerenciado pela equipe sem código) e desenvolvo ferramentas internas e integrações para as operações da associação, trabalhando direto com stakeholders.',
+
+	'Earlier Experience': 'Experiência anterior',
+	exp_umar_role: 'Software Owner (desenvolvedor full stack de CRM)',
 	exp_umar_company: 'Universidade de Marília',
-	exp_umar_period: 'Outubro de 2017 – Setembro de 2023',
-	exp_umar_location: 'Marília, São Paulo, Brasil',
-
+	exp_umar_period: '2017 - 2023',
 	exp_copysupply_role: 'Desenvolvedor de Software (ASP.NET MVC)',
 	exp_copysupply_company: 'Copy Supply',
-	exp_copysupply_period: 'Dezembro de 2017 – Outubro de 2018',
-	exp_copysupply_location: 'São Paulo, Brasil',
-
+	exp_copysupply_period: '2017 - 2018',
 	exp_aliveit_role: 'Desenvolvedor (PHP, C++, Firebird)',
-	exp_aliveit_company: 'alive it',
-	exp_aliveit_period: 'Outubro de 2014 – Dezembro de 2017',
-	exp_aliveit_location: 'Marília, São Paulo, Brasil',
-
+	exp_aliveit_company: 'Alive IT',
+	exp_aliveit_period: '2014 - 2017',
 	exp_masterel_role: 'Desenvolvedor C++',
 	exp_masterel_company: 'Mastersel',
-	exp_masterel_period: 'Outubro de 2010 – Outubro de 2013',
-	exp_masterel_location: 'Marília, São Paulo, Brasil',
+	exp_masterel_period: '2010 - 2013',
 
 	// projects
-	'Featured Projects': 'Projetos em Destaque',
-	"What I've Built": 'O que eu desenvolvi',
-	'View Project': 'Ver Projeto',
+	'Featured Projects': 'Projetos',
+	'Other projects': 'Outros projetos',
+	'View Project': 'Ver projeto',
 
-	proj_gravitylabs_title: 'Gravity Labs',
-
-	proj_gravitylabs_description:
-		'Projeto pessoal. Consultoria de tecnologia e IA que constrói software sob medida, automação e agentes de IA para empresas, da estratégia ao software funcionando.',
-
-	proj_divercity_title: 'Divercity Park',
-
+	proj_vibeflow_description:
+		'App desktop para planejar e executar trabalho com ferramentas de IA na própria máquina. Organiza o trabalho em fluxos e tarefas, acompanha cada execução por um terminal em WebSocket e só conclui um fluxo depois da aprovação do código, comparando snapshots em git tirados antes e depois sem nunca escrever no repositório do projeto.',
+	proj_maison_description:
+		'Sistema de projeto de móveis planejados construído a partir do protótipo HTML do cliente e entregue em uma semana. Reúne edição de projetos em 3D, lista de peças com medida final, plano de corte otimizado por chapa, etiquetas QR por peça e orçamento recalculado a partir do desenho. A ficha pública da peça, aberta por QR, permite ao montador consultar no celular.',
 	proj_divercity_description:
-		'Agente de IA no WhatsApp em produção que responde sobre preços, horários e festas com dados em tempo real da API do parque, segue regras rígidas de preço, repassa conversas para a equipe com um resumo e registra perguntas sem resposta em um ciclo de feedback de FAQ. Também construí o site do parque, com assinatura digital de contratos de festa e ingressos antecipados com validação por QR code.',
-
-	proj_talentlabs_title: 'Talent Labs',
-
+		'Site institucional, venda antecipada de ingressos com liberação de entrada por leitura de QR code e contratos de locação para festas com assinatura digital. Um agente de IA no WhatsApp atende cerca de 20 conversas por dia respondendo preços, horários e dúvidas de festas com dados em tempo real da API do site, e passa a conversa para a equipe com um resumo.',
 	proj_talentlabs_description:
-		'Projeto pessoal, lançado pela Gravity Labs. Plataforma de busca de vagas para candidatos: coleta vagas de várias fontes, usa um LLM para extrair dados estruturados de cada vaga (stack, senioridade, localização, remoto), encontra o contato de recrutamento da empresa e envia candidaturas personalizadas pelo Gmail do próprio candidato, com templates e currículos em inglês e português. Microsserviços em Python e Rust cuidam da adaptação dos currículos e da coleta das vagas.',
-
-	proj_trakk_title: 'Trakk',
-
-	proj_trakk_description:
-		'Lançado pela Gravity Labs. Gerenciador pessoal de metas com um servidor MCP, para que assistentes de IA como o Claude possam ler e atualizar metas e tarefas. Em produção e em uso diário.',
-
-	proj_investidor10_title: 'Plataforma Investidor10',
-
+		'Produto da Gravity Labs, plataforma de busca de vagas com 250 usuários e mais de 25.000 vagas já coletadas. Coleta vagas de várias fontes, usa um LLM para extrair dados estruturados de cada uma e adapta currículo e carta de apresentação para a vaga escolhida.',
 	proj_investidor10_description:
-		'Desenvolvedor líder e responsável pela Carteira, produto de carteira do Investidor10 que atende mais de 24.000 usuários por dia: atualizações em tempo real (WebSockets, cache, Redis) e integrações de IA/MCP. Participei da migração de um monólito Laravel para React 19, Next.js e um app React Native offline-first.',
-
-	proj_bria_title: 'BRIA - Associação Brasil Irlanda',
-
-	proj_bria_description:
-		'Construí o site institucional multilíngue da BRIA com Next.js e Strapi: responsivo, otimizado para SEO e com conteúdo que a equipe gerencia sem código.',
-
-	proj_vega_title: 'Plataforma Vega Checkout',
-
-	proj_vega_description:
-		'Concluí a migração de uma plataforma de checkout de ASP.NET MVC para Laravel e Alpine.js após a aquisição pela Monetizze e migrei sua camada de gateways de pagamento configuráveis por cliente, cobrindo mais de 50 opções de gateway.',
-
-	proj_intelbras_title: 'Plataforma Solar Intelbras',
-
-	proj_intelbras_description:
-		'Desenvolvi ferramentas de dimensionamento de painéis solares, cálculo de retorno sobre investimento, captação de leads e integração com CRM para a plataforma de energia renovável da Intelbras.',
-
-	proj_parceiro_title: 'Parceiro da Construção',
-
+		'Responsável técnico pela Carteira, produto de portfólio da Investidor10, e principal referência em decisões de arquitetura e code review. Conduzi a migração de React Router para Next.js e construí integrações de IA e MCP para bots e insights sobre a carteira do usuário. A plataforma já registrou 24.000 acessos em um único dia.',
 	proj_parceiro_description:
-		'Projetei e construí uma plataforma de treinamento e certificação para a construção civil: cursos online, avaliações automatizadas e certificados digitais, com cerca de 1.500 usuários ativos.',
+		'Plataforma de treinamento e certificação para a construção civil (cursos online, avaliações automatizadas, certificados digitais) com cerca de 1.500 usuários ativos. Desenvolvida na Diwe, consultoria de software para grandes empresas brasileiras.',
 
-	proj_tom_title: 'Plataforma Tom Incorporadora',
-
-	proj_tom_description:
-		'Desenvolvi uma aplicação administrativa para uma incorporadora com dashboards, gestão de documentos, comunicação com clientes e registros de projetos.',
-
-	proj_inteligenzia_title: 'Portal do Cliente Inteligenzia',
-
-	proj_inteligenzia_description:
-		'Desenvolvi um portal para a Inteligenzia que reúne status de projetos, relatórios de desempenho e mensagens entre clientes e agência.',
-
-	proj_mudascarvalho_title: 'Site Mudas Carvalho',
-
-	proj_mudascarvalho_description:
-		'Desenvolvi o site de um viveiro familiar no interior de São Paulo, com a história da empresa, mudas disponíveis e práticas de cultivo sustentável.',
-
-	proj_orazelo_title: 'Aplicativo Orazelo',
-
-	proj_orazelo_description:
-		'Desenvolvi um aplicativo cristão de saúde mental e autoconhecimento para Google Play e App Store, com reflexões guiadas, conteúdo espiritual e ferramentas de crescimento pessoal.',
-
-	proj_rh99_title: 'Plataforma RH99',
-
-	proj_rh99_description:
-		'Desenvolvi uma rede profissional onde especialistas e gestores de recursos humanos podem criar perfis, publicar conteúdo, discutir temas e encontrar oportunidades de recrutamento.',
-
-	proj_unimed_title: 'Portal Unimed SJRP',
-
-	proj_unimed_description:
-		'Desenvolvi um portal de serviços para a Unimed São José do Rio Preto com informações de planos e serviços online para clientes, profissionais de saúde e parceiros.',
+	proj_other_trakk_description:
+		'App de metas e tarefas com servidor MCP próprio, para assistentes de IA lerem e atualizarem as metas. Em produção e em uso diário.',
+	proj_other_bria_description:
+		'Site institucional multilíngue: responsivo, otimizado para SEO, com conteúdo gerenciado pela equipe sem código.',
+	proj_other_vega_description:
+		'Migração do sistema de checkout legado em ASP.NET MVC para Laravel e Alpine.js, incluindo a camada de gateways de pagamento por cliente.',
+	proj_other_intelbras_description:
+		'Ferramentas de dimensionamento de painéis solares, cálculo de ROI, captura de leads e integração com CRM.',
+	proj_other_tom_description:
+		'App administrativo para uma incorporadora: dashboards, gestão de documentos, comunicação com clientes e registros de projetos.',
+	proj_other_inteligenzia_description:
+		'Portal do cliente com status de projetos, relatórios de desempenho e mensagens entre cliente e agência.',
+	proj_other_mudascarvalho_description:
+		'Site de um viveiro de mudas familiar: história, mudas disponíveis e práticas de cultivo sustentável.',
+	proj_other_orazelo_description:
+		'App cristão de saúde mental e autoconhecimento para Google Play e App Store.',
+	proj_other_rh99_description:
+		'Rede profissional para especialistas e gestores de RH: perfis, publicações, discussões e oportunidades de recrutamento.',
+	proj_other_unimed_description:
+		'Portal de serviços com informações de planos e serviços online para clientes, profissionais de saúde e parceiros.',
 
 	// education
+	edu_degree_label: 'Formação',
 	edu_unimar_title: 'Tecnólogo em Análise e Desenvolvimento de Sistemas',
-	edu_unimar_description:
-		'Universidade de Marília (UNIMAR) — Brasil (Janeiro de 2013 – Dezembro de 2016)',
+	edu_unimar_description: 'Universidade de Marília (UNIMAR) | 2013 - 2016',
 
-	edu_harvardX_title:
-		'CS50 – Introdução à Inteligência Artificial com Python',
-	edu_harvardX_description: 'Harvard University (Fevereiro – Abril de 2025)',
-
-	edu_deepLearning_title:
-		'Machine Learning Supervisionado: Regressão e Classificação',
-	edu_deepLearning_description: 'Stanford University / DeepLearning.AI',
-
-	edu_futureLearning_title: 'Inglês para Desenvolvimento de Carreira, nível C1',
-	edu_futureLearning_description:
-		'Future Learning — 25 semanas (Março de 2025 – Julho de 2026)',
-
+	edu_certs_label: 'Certificados',
 	edu_awsPromptEngineering_title: 'Essentials of Prompt Engineering',
-	edu_awsPromptEngineering_description:
-		'Amazon Web Services (AWS) (Dezembro de 2026)',
+	edu_awsPromptEngineering_description: 'AWS | dez. 2026',
+	edu_deepLearning_title:
+		'Supervised Machine Learning: Regression and Classification',
+	edu_deepLearning_description: 'DeepLearning.AI e Stanford, Coursera',
+	edu_harvardX_title: "CS50's Introduction to AI with Python",
+	edu_harvardX_description: 'Harvard, edX',
+	edu_futureLearning_title:
+		'English for Career Development, nível C1, 3 x 25 semanas',
+	edu_futureLearning_description: 'Future Learning Dublin',
+
+	edu_languages_label: 'Idiomas',
+	edu_languages_value:
+		'Português (nativo), inglês (profissional fluente; cursos de nível C1 em Dublin)',
 
 	// skills
-	'Skills & Technologies': 'Habilidades & Tecnologias',
-	'Technical Expertise': 'Conhecimentos Técnicos',
+	'Skills & Technologies': 'Principais Competências',
 
-	skills_arch_label: 'Engenharia de Software',
-	skills_arch_skills:
-		'APIs REST · Microsserviços · Sistemas Orientados a Eventos · Filas Assíncronas · Pagamentos · WebSockets · System Design',
-
-	skills_backend_label: 'Backend',
-	skills_backend_skills: 'Node.js · NestJS · Laravel · Django · FastAPI · PHP · Python · Strapi',
-
+	skills_languages_label: 'Linguagens',
+	skills_languages_skills: 'TypeScript, JavaScript, PHP, Python',
 	skills_frontend_label: 'Frontend',
 	skills_frontend_skills:
-		'React · Next.js · React Native · TypeScript · Alpine.js',
-
-	skills_data_label: 'Bancos de Dados & Cache',
-	skills_data_skills: 'PostgreSQL · MySQL · Redis',
-
-	skills_cloud_label: 'Cloud & Infraestrutura',
-	skills_cloud_skills: 'AWS · Docker · Vercel · Supabase · Bitbucket',
-
-	skills_ai_label: 'Agentes de IA & LLMs',
+		'React, Next.js, Nuxt, Vue, React Native, Tailwind CSS',
+	skills_backend_label: 'Backend',
+	skills_backend_skills:
+		'Laravel (PHP), Laravel Go, Node.js, NestJS, Django, FastAPI, APIs REST, microsserviços, filas e sistemas orientados a eventos',
+	skills_ai_label: 'IA',
 	skills_ai_skills:
-		'LLMs · API da OpenAI · API da Anthropic · MCP · n8n · WAHA · Claude Code',
-
-	'Earlier Experience': 'Experiência Anterior',
-
-	// key achievements
-	'Key Achievements': 'Principais Resultados',
-
-	achievements_high_traffic:
-		'Desenvolvedor líder de um produto de investimentos que atende 24.000+ usuários por dia e ajudei a escalar uma plataforma de pagamentos até aproximadamente R$6,5 milhões em volume mensal no pico.',
-
-	achievements_business_mindset:
-		'Construí fluxos antifraude que, junto com o processo de pós-venda e suporte da empresa, reduziram em mais de 60% os casos de fraude e chargeback.',
-
-	achievements_availability:
-		'Baseado em Dublin, Irlanda. Disponível para contratos remotos, meio período ou período integral, com sobreposição de fuso horário europeu e brasileiro.',
+		'desenvolvimento assistido por IA, agentes com LLM, tool calling, MCP, n8n, APIs da OpenAI e da Anthropic',
+	skills_data_label: 'Dados e infraestrutura',
+	skills_data_skills:
+		'PostgreSQL, MySQL, MongoDB, Redis, Docker, GitHub Actions, Vercel, Supabase',
 
 	// contact
 	'Get in Touch': 'Entre em Contato',
 	"Let's Build Something Great": 'Vamos trabalhar juntos',
 
 	contactDescription:
-		'Disponível para contratos remotos, meio período ou período integral, com sobreposição de fuso horário europeu e brasileiro. Entre em contato.',
+		'Disponível para trabalho remoto, contratado como PJ (B2B). Baseado em Dublin, com sobreposição de fuso com Europa e Américas.',
 
 	Location: 'Localização',
 	Phone: 'WhatsApp',
 
 	contactLocationValue: 'Dublin, Irlanda',
 	contactPhoneValue: '+55 14 99676 6177',
-
-	// download CV
-	'Error generating PDF. Please try again.':
-		'Erro ao gerar o PDF. Tente novamente.',
-
-	'Generating your CV...': 'Gerando seu currículo...',
-	'Starting download...': 'Iniciando download...',
 
 	// footer
 	'All rights reserved': 'Todos os direitos reservados',

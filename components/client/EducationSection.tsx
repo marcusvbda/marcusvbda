@@ -4,48 +4,13 @@ import { Card, CardHeader, CardTitle } from '@/components/ui/card';
 import { useLanguage } from '@/contexts/language-context';
 import { motion, type Variants } from 'framer-motion';
 
-const EDUCATION: Array<{
-	id: string;
-	titleKey: string;
-	titleEn: string;
-	descKey: string;
-	descEn: string;
-}> = [
-	{
-		id: 'unimar',
-		titleKey: 'edu_unimar_title',
-		titleEn: 'Technologist Degree in Systems Analysis and Development',
-		descKey: 'edu_unimar_description',
-		descEn: 'Universidade de Marília (UNIMAR) — Brazil (January 2013 – December 2016)',
-	},
-	{
-		id: 'harvardX',
-		titleKey: 'edu_harvardX_title',
-		titleEn: "CS50's Introduction to Artificial Intelligence with Python",
-		descKey: 'edu_harvardX_description',
-		descEn: 'Harvard University (February – April 2025)',
-	},
-	{
-		id: 'deepLearning',
-		titleKey: 'edu_deepLearning_title',
-		titleEn: 'Supervised Machine Learning: Regression and Classification',
-		descKey: 'edu_deepLearning_description',
-		descEn: 'Stanford University / DeepLearning.AI',
-	},
-	{
-		id: 'futureLearning',
-		titleKey: 'edu_futureLearning_title',
-		titleEn: 'English for Career Development, C1 level',
-		descKey: 'edu_futureLearning_description',
-		descEn: 'Future Learning — 25 weeks (March 2025 – July 2026)',
-	},
-	{
-		id: 'awsPromptEngineering',
-		titleKey: 'edu_awsPromptEngineering_title',
-		titleEn: 'Essentials of Prompt Engineering',
-		descKey: 'edu_awsPromptEngineering_description',
-		descEn: 'Amazon Web Services (AWS) (December 2026)',
-	},
+// Copy lives in dictionaries/{en,pt}.ts, fed from cvs/{en,pt}.md.
+const DEGREES = ['unimar'];
+const CERTIFICATIONS = [
+	'awsPromptEngineering',
+	'deepLearning',
+	'harvardX',
+	'futureLearning',
 ];
 
 const containerVariants: Variants = {
@@ -83,35 +48,49 @@ export default function Content() {
 				</motion.div>
 
 				<motion.div
-					className="space-y-8 grid"
+					className="space-y-10"
 					variants={containerVariants}
 					initial="hidden"
 					whileInView="visible"
 					viewport={{ once: true, amount: 0.1 }}
 				>
-					{EDUCATION.map((item) => (
-						<motion.div key={`edu_${item.id}`} variants={cardVariants}>
-							<motion.div
-								whileHover={{ scale: 1.01, x: 6 }}
-								transition={{ type: 'spring', stiffness: 250, damping: 22 }}
-							>
-								<Card>
-									<CardHeader>
-										<div className="flex items-start justify-between gap-4">
-											<div className="space-y-1 flex-1">
-												<CardTitle className="text-2xl flex items-center gap-2">
-													{t(item.titleKey, item.titleEn)}
-												</CardTitle>
-												<p className="text-sm text-muted-foreground">
-													{t(item.descKey, item.descEn)}
-												</p>
-											</div>
-										</div>
-									</CardHeader>
-								</Card>
-							</motion.div>
-						</motion.div>
+					{[
+						{ label: 'edu_degree_label', ids: DEGREES },
+						{ label: 'edu_certs_label', ids: CERTIFICATIONS },
+					].map((group) => (
+						<div key={group.label} className="space-y-4">
+							<h3 className="text-lg font-semibold text-muted-foreground border-b border-border pb-2">
+								{t(group.label)}
+							</h3>
+							<div className="grid gap-4">
+								{group.ids.map((id) => (
+									<motion.div key={`edu_${id}`} variants={cardVariants}>
+										<motion.div
+											whileHover={{ scale: 1.01, x: 6 }}
+											transition={{ type: 'spring', stiffness: 250, damping: 22 }}
+										>
+											<Card>
+												<CardHeader>
+													<CardTitle className="text-xl">
+														{t(`edu_${id}_title`)}
+													</CardTitle>
+													<p className="text-sm text-muted-foreground">
+														{t(`edu_${id}_description`)}
+													</p>
+												</CardHeader>
+											</Card>
+										</motion.div>
+									</motion.div>
+								))}
+							</div>
+						</div>
 					))}
+					<div className="space-y-4">
+						<h3 className="text-lg font-semibold text-muted-foreground border-b border-border pb-2">
+							{t('edu_languages_label')}
+						</h3>
+						<p className="text-muted-foreground">{t('edu_languages_value')}</p>
+					</div>
 				</motion.div>
 			</div>
 		</section>
